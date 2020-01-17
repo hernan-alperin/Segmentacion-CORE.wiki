@@ -1,7 +1,7 @@
 Diseño de registro BASE - ADRA
 
  |  campos  | tipo| longitud  |
- |  -----  |  ---- | ---  |
+ |  -----  |  ---- | ---:  |
  | PROV | Alfanumerico| 2  |
  | NOM_PROVIN | Alfanumerico| 33  |
  | DPTO | Alfanumerico| 3  |
