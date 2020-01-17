@@ -1,37 +1,37 @@
 
 Diseño de registro BASE - ADRA
 
-| campos |
+| campos |Alfanumerico|
 -----
-|PROV|
-|NOM_PROVIN|
-|DPTO|
-|NOM_DPTO|
-|CODAGLO|
-|CODLOC|
-|NOM_LOC|
-|CODENT|
-|NOM_ENT|
-|FRAC|
-|RADIO|
-|MZA|
-|LADO|
-|NRO_INICIA|
-|NRO_FINAL|
-|ORDEN_RECO|
-|NROLIST|
-|CCALLE|
-|NCALLE|
-|NROCATASTR|
-|PISO|
-|CASA|
-|DPTOHAB|
-|SECTOR|
-|EDIFICIO|
-|ENTRADA|
-|TIPOVIV|
-|DESCRIP|
-|DESCRIPL|
-|CPOSTAL|
-|ORDRECMZA|
+|PROV|Alfanumerico|
+|NOM_PROVIN|Alfanumerico|
+|DPTO|Alfanumerico|
+|NOM_DPTO|Alfanumerico|
+|CODAGLO|Alfanumerico|
+|CODLOC|Alfanumerico|
+|NOM_LOC|Alfanumerico|
+|CODENT|Alfanumerico|
+|NOM_ENT|Alfanumerico|
+|FRAC|Alfanumerico|
+|RADIO|Alfanumerico|
+|MZA|Alfanumerico|
+|LADO|Alfanumerico|
+|NRO_INICIA|Alfanumerico|
+|NRO_FINAL|Alfanumerico|
+|ORDEN_RECO|Alfanumerico|
+|NROLIST|Alfanumerico|
+|CCALLE|Alfanumerico|
+|NCALLE|Alfanumerico|
+|NROCATASTR|Alfanumerico|
+|PISO|Alfanumerico|
+|CASA|Alfanumerico|
+|DPTOHAB|Alfanumerico|
+|SECTOR|Alfanumerico|
+|EDIFICIO|Alfanumerico|
+|ENTRADA|Alfanumerico|
+|TIPOVIV|Alfanumerico|
+|DESCRIP|Alfanumerico|
+|DESCRIPL|Alfanumerico|
+|CPOSTAL|Alfanumerico|
+|ORDRECMZA|Alfanumerico|
 
